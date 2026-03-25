@@ -1,0 +1,159 @@
+/* No custom CSS used. Tailwind utility classes are applied directly in App.jsx. */
+
+.title {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.4rem);
+  letter-spacing: 0.04em;
+}
+
+.subtitle {
+  margin: 0.35rem 0 1.1rem;
+  color: var(--soft);
+  font-size: 0.95rem;
+}
+
+.search-container {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.search-input {
+  width: 240px;
+  border: 1px solid #4b5563;
+  border-radius: 9999px;
+  padding: 0.7rem 1rem;
+  background: rgba(255, 255, 255, 0.14);
+  color: white;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+}
+
+.search-btn {
+  border: 0;
+  border-radius: 9999px;
+  padding: 0.7rem 1.3rem;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #0f172a;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.search-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+}
+
+.status {
+  margin: 0.6rem auto;
+  width: fit-content;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+}
+
+.status.loading {
+  background: rgba(56, 189, 248, 0.2);
+  color: #a5f3fc;
+}
+
+.status.error {
+  background: rgba(248, 113, 113, 0.25);
+  color: #fecaca;
+}
+
+.current-weather {
+  border-top: 1px solid var(--card-border);
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+
+.current-header {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.current-icon {
+  font-size: 2.3rem;
+  color: #facc15;
+}
+
+.current-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.current-header p {
+  margin: 0.2rem 0 0;
+  color: var(--soft);
+  font-size: 0.85rem;
+}
+
+.current-metric {
+  display: flex;
+  gap: 1.4rem;
+  align-items: center;
+  margin-top: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.temp {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.wind {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--soft);
+}
+
+.forecast-grid {
+  margin-top: 1.2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(108px, 1fr));
+  gap: 0.8rem;
+}
+
+.forecast-item {
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  padding: 0.8rem;
+  background: rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.day-name {
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.forecast-icon {
+  font-size: 1.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.temp-row {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.temp-max {
+  color: #fde047;
+  font-weight: 700;
+}
+
+.temp-min {
+  color: #93c5fd;
+}
+
